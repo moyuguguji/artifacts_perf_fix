@@ -6,7 +6,7 @@
 
 ## 中文简介
 
-适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **Artifacts（奇异饰品）** 性能优化与 Bug 修复附属模组。
+适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **[Artifacts（奇异饰品）](https://modrinth.com/mod/artifacts)**（[CurseForge](https://www.curseforge.com/minecraft/mc-mods/artifacts)）性能优化与 Bug 修复附属模组。
 
 ### 主要功能
 - 针对 Artifacts 提供性能优化与饰品失效/状态同步 Bug 修复。
@@ -31,7 +31,7 @@
 
 ## English
 
-A performance optimization and bug fix addon for **Artifacts** on **Minecraft 1.21.1 (NeoForge 21.1.267)**.
+A performance optimization and bug fix addon for **[Artifacts](https://modrinth.com/mod/artifacts)** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/artifacts)) on **Minecraft 1.21.1 (NeoForge 21.1.267)**.
 
 ### Key Features
 - Performance optimizations and artifact invalidation/state bug fixes for Artifacts.

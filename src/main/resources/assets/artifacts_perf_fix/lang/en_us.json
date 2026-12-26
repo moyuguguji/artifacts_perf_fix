@@ -1,0 +1,5 @@
+{
+  "artifacts_perf_fix.tooltip.disabled": "[Disabled]",
+  "artifacts_perf_fix.tooltip.disabled_hint": "Press %s or use the toggle wheel to re-enable",
+  "artifacts_perf_fix.tooltip.disabled_unbound": "Bind a toggle key in Controls or use the toggle wheel to re-enable"
+}

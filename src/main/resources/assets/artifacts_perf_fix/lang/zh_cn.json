@@ -1,0 +1,5 @@
+{
+  "artifacts_perf_fix.tooltip.disabled": "[已关闭]",
+  "artifacts_perf_fix.tooltip.disabled_hint": "按 %s 或通过快捷键轮盘重新启用",
+  "artifacts_perf_fix.tooltip.disabled_unbound": "请在按键设置中绑定切换键或通过快捷键轮盘重新启用"
+}

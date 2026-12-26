@@ -1,0 +1,42 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.artifactsperffix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.artifactsperffix.mixin.ArtifactsPerfFixMixinPlugin",
+  "mixins": [
+    "ArtifactHooksMixin",
+    "ArtifactHooksNeoForgeMixin",
+    "AttributeModifiersEntryMixin",
+    "CeilingHeightFilterMixin",
+    "CureEffectsMixin",
+    "CuriosSlotProviderMixin",
+    "DoubleJumpPacketMixin",
+    "DynamicAttributeModifierMixin",
+    "EquipmentHelperMixin",
+    "EquipmentMobEffectsEntryMixin",
+    "EquipmentSlotManagerAccessor",
+    "FluidCollisionMixin",
+    "ItemConfigsMixin",
+    "ItemCooldownsAccessor",
+    "MagnetismMobEffectMixin",
+    "ModLootTablesMixin",
+    "PostDamageEffectsMixin",
+    "SurfaceFlatnessFilterMixin",
+    "SwimDataMixin",
+    "SwimInAirMixin",
+    "UmbrellaItemMixin",
+    "WearableArtifactCurioMixin"
+  ],
+  "client": [
+    "client.CooldownOverlayRendererMixin",
+    "client.CuriosRenderingHandlerMixin",
+    "client.HeliumFlamingoOverlayMixin",
+    "client.ModKeyMappingsAccessor",
+    "client.SwimInAirInputHooksMixin",
+    "client.ToggleInputListenerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
